@@ -15,26 +15,24 @@ html, body {
 }
 
 .light-theme {
-    --background: url("https://tailwindcss.com/_next/static/media/hero@75.b2469a49.jpg");
+    --background: url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?q=80&w=1920&auto=format&fit=crop");
     --primary: #F8FAFC;
     --secondary: #0F172A;
     --txt: #000;
     --heading: #2dd9fe;
     --btn-color: #fff;
     --btn-background: #5f99be;
-    --search-background: #000;
-    --c: #2dd9fe;
-    --hover_bg_change: backdrop-filter:6px;
+    --search-background: #ffffff;
 }
 
 .dark-theme {
-    --background: url("https://tailwindcss.com/_next/static/media/hero-dark@90.dba36cdf.jpg");
-    --primary: rgb(30,41,59);
+    --background: url("https://images.unsplash.com/photo-1519608487953-e999c86e7455?q=80&w=1920&auto=format&fit=crop");
+    --primary: #111827;
     --secondary: #D5DDF0;
-    --txt: #fff;
-    --heading: #4666FF;
-    --btn-color: #000;
-    --btn-background: #5f99be;
+    --txt: #ffffff;
+    --heading: #60A5FA;
+    --btn-color: #ffffff;
+    --btn-background: #3B82F6;
     --search-background: #18181b;
 }
 

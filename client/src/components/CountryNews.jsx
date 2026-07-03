@@ -5,6 +5,8 @@ import Loader from './Loader';
 
 function CountryNews() {
   const params = useParams();
+  console.log("CountryNews Rendered");
+console.log("ISO:", params.iso);
   const [data, setData] = useState([]);
   const [page, setPage] = useState(1);
   const [totalResults, setTotalResults] = useState(1);
@@ -32,13 +34,17 @@ function CountryNews() {
         throw new Error('Network response was not ok');
       })
       .then((myJson) => {
-        if (myJson.success) {
-          setTotalResults(myJson.data.totalResults);
-          setData(myJson.data.articles);
-        } else {
-          setError(myJson.message || 'An error occurred');
-        }
-      })
+  console.log("API Response:", myJson);
+
+  if (myJson.success) {
+    console.log("Articles:", myJson.data.articles);
+
+    setTotalResults(myJson.data.totalResults);
+    setData(myJson.data.articles);
+  } else {
+    setError(myJson.message || "An error occurred");
+  }
+})
       .catch((error) => {
         console.error('Fetch error:', error);
         setError('Failed to fetch news. Please try again later.');
